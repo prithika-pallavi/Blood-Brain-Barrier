@@ -1,4 +1,4 @@
-# BBB+ / BBB- Classification using Random Forest and RDKit and GCN
+# BBB+ / BBB- Classification using Random Forest and RDKit.
 
 This project implements a basic **Machine Learning classification model** to predict whether a molecule is **Blood-Brain Barrier permeable (BBB+)** or **non-permeable (BBB-)** using **Random Forest** and molecular descriptors generated from **SMILES** strings.
 
